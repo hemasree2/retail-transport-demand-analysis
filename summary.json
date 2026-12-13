@@ -1,0 +1,23 @@
+{
+  "n_rows": 225,
+  "datasets": [
+    "Dublin_Bikes",
+    "IE_Retail_Revenue",
+    "IE_Retail_Units"
+  ],
+  "models": [
+    "Hybrid",
+    "LightGBM",
+    "Prophet",
+    "SARIMAX",
+    "XGBoost"
+  ],
+  "groups": [
+    "G0_none",
+    "G1_promo",
+    "G2_holiday",
+    "G3_weather",
+    "G4_all"
+  ],
+  "n_dm_tests": 450
+}
